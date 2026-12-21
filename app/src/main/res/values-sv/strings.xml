@@ -1,54 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Machine-assisted first-pass draft, not yet reviewed by a Swedish speaker.
      Excluded from the build by androidResources.localeFilters until a translator signs it off. -->
-    <string name="overlay_channel_name">Pause-bubblan</string>
-    <string name="overlay_channel_description">Håller Pause-bubblan synlig medan du använder andra appar.</string>
+    <string name="overlay_channel_name">Pausbubbla</string>
+    <string name="overlay_channel_description">Låter pausbubblan ligga kvar på skärmen medan du använder andra appar.</string>
     <string name="overlay_notification_title">Pause är redo</string>
     <string name="overlay_notification_text">Tryck på bubblan för att ställa in en timer.</string>
     <string name="overlay_notification_off_text">Tryck på Starta för att visa bubblan.</string>
     <string name="overlay_notification_start">Starta</string>
-    <string name="overlay_notification_active_soon">Alarm om mindre än en minut</string>
-    <string name="overlay_notification_active_minutes">Alarm om %1$d min</string>
-    <string name="overlay_notification_active_hours">Alarm om %1$d h</string>
-    <string name="overlay_notification_active_hm">Alarm om %1$d h %2$d min</string>
-    <string name="overlay_bubble_description">Pause-bubblan</string>
+    <string name="overlay_notification_active_soon">Larm om mindre än en minut</string>
+    <string name="overlay_notification_active_minutes">Larm om %1$d min</string>
+    <string name="overlay_notification_active_hours">Larm om %1$d tim</string>
+    <string name="overlay_notification_active_hm">Larm om %1$d tim och %2$d min</string>
+    <string name="overlay_bubble_description">Pausbubbla</string>
     <string name="dismiss_description">Dra hit för att dölja bubblan</string>
-
     <!-- Compact unit suffixes shown beside a number (bubble countdown, setup steppers). -->
-    <string name="unit_hours_short">%1$d h</string>
+    <string name="unit_hours_short">%1$d tim</string>
     <string name="unit_minutes_short">%1$d min</string>
     <string name="unit_seconds_short">%1$d s</string>
-
     <!-- Timer picker (Phase 3) -->
     <string name="picker_title">Ställ in en paustimer</string>
-    <string name="picker_subtitle">Räkna ner en tid eller ställ in ett klockalarm</string>
+    <string name="picker_subtitle">Räkna ned en tid eller ställ in ett klockslag för larmet</string>
     <string name="picker_mode_duration">Längd</string>
-    <string name="picker_mode_alarm">Alarm</string>
+    <string name="picker_mode_alarm">Larm</string>
     <string name="picker_custom_start">Starta</string>
-    <string name="picker_set_alarm">Ställ in alarm</string>
-    <string name="picker_cancel">Avbryt timer</string>
-    <string name="picker_active_title">Paustimer</string>
+    <string name="picker_set_alarm">Ställ in larm</string>
+    <string name="picker_cancel">Avbryt timern</string>
+    <string name="picker_active_title">Pausklocka</string>
     <string name="picker_remaining_label">Återstående tid</string>
     <string name="picker_show_countdown">Visa nedräkning</string>
-
     <!-- 4-7-8 breathing wind-down (default stop mode) -->
     <string name="breathing_in">Andas in</string>
-    <string name="breathing_hold">Håll</string>
+    <string name="breathing_hold">Håll andan</string>
     <string name="breathing_out">Andas ut</string>
-    <string name="breathing_keep">Fortsätt skrolla</string>
-    <string name="breathing_stop">Sluta för nu</string>
-    <string name="breathing_snooze">Snooza %1$d min</string>
-
+    <string name="breathing_keep">Fortsätt rulla</string>
+    <string name="breathing_stop">Stoppa för tillfället</string>
+    <string name="breathing_snooze">Skjut upp i %1$d min</string>
     <!-- App-blocking break (shown when a chosen app is opened during a "Stop for now" break) -->
     <string name="block_title">Tar en paus</string>
     <string name="block_subtitle">%1$s är pausad</string>
     <string name="block_subtitle_generic">Den här appen</string>
     <string name="block_go_home">Gå till startskärmen</string>
-    <string name="block_end_early">Avsluta pausen tidigare</string>
-    <string name="block_confirm_title">Avsluta pausen tidigare?</string>
-    <string name="block_confirm_end">Avsluta paus</string>
-
+    <string name="block_end_early">Avsluta pausen tidigt</string>
+    <string name="block_confirm_title">Avsluta pausen i förtid?</string>
+    <string name="block_confirm_end">Avsluta pausen</string>
     <!-- Setup screen (Compose) -->
     <string name="start_overlay">Starta Pause</string>
     <string name="stop_overlay">Stoppa Pause</string>
@@ -59,64 +54,108 @@
     <string name="perm_notifications">Skicka aviseringar</string>
     <string name="perm_battery">Ignorera batterioptimering</string>
     <string name="perm_usage">Användningsåtkomst (valfritt)</string>
-    <string name="perm_grant">Tillåt</string>
+    <string name="perm_grant">Ge behörighet</string>
     <string name="perm_granted">Beviljad</string>
-    <string name="hero_tagline">En bubbla du trycker på för att ställa in en ”sluta använda appen”-timer.</string>
-
+    <string name="hero_tagline">En bubbla som du trycker på för att ställa in en timer för att sluta använda appen.</string>
     <string name="section_bubble">Bubbla</string>
     <string name="show_countdown_title">Visa nedräkning på bubblan</string>
-    <string name="show_countdown_subtitle">Av visar i stället ett timglas som rinner ut.</string>
+    <string name="show_countdown_subtitle">När detta är avstängt visas ett timglas som töms i stället.</string>
     <string name="match_icon_size">Matcha ikonstorleken för:</string>
     <string name="preset_custom">Anpassad</string>
     <string name="bubble_size">Storlek</string>
-    <string name="bubble_edge_gap">Kantavstånd</string>
+    <string name="bubble_edge_gap">Avstånd till kanten</string>
     <string name="bubble_size_readout">Faktisk storlek ≈ %1$ddp · %2$ddp från kanten</string>
-    <string name="slider_readout">%1$s · %2$s %%</string>
-
+    <string name="slider_readout">%1$s · %2$s%%</string>
     <string name="section_appearance">Utseende</string>
     <string name="theme_system">System</string>
     <string name="theme_light">Ljust</string>
     <string name="theme_dark">Mörkt</string>
     <string name="custom_color">Anpassad färg</string>
-    <string name="custom_color_pick">Välj…</string>
-    <string name="custom_color_preview">Förhandsvisning</string>
-    <string name="done">Klar</string>
-
-    <string name="section_breathing">Lugnande andning</string>
+    <string name="custom_color_pick">Välj …</string>
+    <string name="custom_color_preview">Förhandsvisa</string>
+    <string name="done">Klart</string>
+    <string name="section_breathing">Nedvarvning med andning</string>
     <string name="no_skip_lock">Minsta övningstid</string>
     <!-- Screen-reader labels for the stepper buttons; %1$s is the setting being changed. -->
-    <string name="snooze_length">Snooze-längd</string>
-
+    <string name="snooze_length">Uppskjutningens längd</string>
     <string name="section_app_blocking">Appblockering</string>
-    <string name="app_blocking_desc">\"Sluta för nu\" täcker dessa appar om du öppnar dem under pausen.</string>
-    <string name="usage_needed">Kräver behörigheten Användningsåtkomst ovan för att märka när du öppnar en blockerad app.</string>
+    <string name="app_blocking_desc">”Stoppa för tillfället” täcker dessa appar om du öppnar dem under pausen.</string>
+    <string name="usage_needed">Behörigheten för användningsåtkomst ovan krävs för att upptäcka när du öppnar en blockerad app.</string>
     <string name="break_length">Pauslängd</string>
     <string name="apps_chosen_none">Inga appar valda</string>
-    <string name="choose">Välj…</string>
-
+    <string name="choose">Välj …</string>
     <string name="apps_to_block">Appar att blockera</string>
     <string name="apps_to_block_subtitle">Om du öppnar dessa under en paus visas en påminnelse i helskärm.</string>
     <string name="search_apps">Sök appar</string>
     <string name="clear_search">Rensa sökning</string>
     <string name="no_apps_found">Inga appar hittades</string>
-    <string name="no_apps_match">Inga appar matchar “%1$s”</string>
+    <string name="no_apps_match">Inga appar matchar ”%1$s”</string>
     <string name="clear_all">Rensa alla</string>
-
     <!-- First-run setup wizard -->
     <string name="onb_welcome_title">Välkommen till Pause</string>
-    <string name="onb_welcome_body">En bubbla för att ställa in en ”sluta använda appen”-timer. Nu sätter vi igång.</string>
+    <string name="onb_welcome_body">En bubbla för att ställa in en timer för att sluta använda appen. Nu ställer vi in den.</string>
     <string name="onb_language_title">Språk</string>
-    <string name="onb_language_body">Välj ditt språk. Du kan ändra det senare i telefonens inställningar.</string>
+    <string name="onb_language_body">Välj språk. Du kan ändra det senare i telefonens inställningar.</string>
     <string name="lang_system">Systemstandard</string>
     <string name="onb_permissions_title">Behörigheter</string>
-    <string name="onb_permissions_body">Pause behöver ett par behörigheter för att visa bubblan och dess påminnelser.</string>
+    <string name="onb_permissions_body">Pause behöver ett par behörigheter för att visa bubblan och påminnelserna.</string>
     <string name="onb_size_title">Vilken app använder du mest?</string>
-    <string name="onb_size_body">Vi anpassar bubblans storlek efter appens knappar.</string>
+    <string name="onb_size_body">Vi anpassar bubblans storlek efter den appens knappar.</string>
     <string name="onb_apps_title">Blockera distraherande appar</string>
-    <string name="onb_apps_body">Valfritt — ge Användningsåtkomst och välj sedan vilka appar en paus ska täcka.</string>
+    <string name="onb_apps_body">Valfritt – ge åtkomst till användningsdata och välj sedan apparna som ska täckas under pausen.</string>
     <string name="onb_done_title">Allt är klart</string>
     <string name="onb_done_body">Tryck på Kom igång för att visa bubblan.</string>
     <string name="onb_back">Tillbaka</string>
     <string name="onb_next">Nästa</string>
     <string name="onb_get_started">Kom igång</string>
+    <string name="picker_minutes_label" tools:ignore="MissingTranslation">min</string>
+    <string name="stepper_decrease" tools:ignore="MissingTranslation">Minska %1$s</string>
+    <string name="stepper_increase" tools:ignore="MissingTranslation">Öka %1$s</string>
+    <plurals name="apps_chosen" tools:ignore="MissingTranslation">
+        <item quantity="one">%1$d app vald</item>
+        <item quantity="other">%1$d appar valda</item>
+    </plurals>
+    <plurals name="apps_selected" tools:ignore="MissingTranslation">
+        <item quantity="one">%1$d markerad</item>
+        <item quantity="other">%1$d markerade</item>
+    </plurals>
+    <string name="onb_breathing_title" tools:ignore="MissingTranslation">När timern löper ut</string>
+    <string name="onb_breathing_body" tools:ignore="MissingTranslation">Först kommer en kort andningsövning. Du väljer hur länge den ska pågå innan du kan stänga den.</string>
+    <string name="breathing_skip" tools:ignore="MissingTranslation">Hoppa över direkt</string>
+    <string name="breathing_skip_subtitle" tools:ignore="MissingTranslation">Visa knapparna för att stänga så snart timern löper ut.</string>
+    <string name="settings_title" tools:ignore="MissingTranslation">Inställningar</string>
+    <string name="section_about" tools:ignore="MissingTranslation">Om</string>
+    <string name="about_version" tools:ignore="MissingTranslation">Version</string>
+    <string name="about_license" tools:ignore="MissingTranslation">Licens</string>
+    <string name="about_source_code" tools:ignore="MissingTranslation">Källkod</string>
+    <string name="about_translate" tools:ignore="MissingTranslation">Hjälp till att översätta</string>
+    <string name="about_no_browser" tools:ignore="MissingTranslation">Ingen app hittades som kan öppna länken.</string>
+    <plurals name="perm_missing" tools:ignore="MissingTranslation">
+        <item quantity="one">%1$d saknas</item>
+        <item quantity="other">%1$d saknas</item>
+    </plurals>
+    <string name="feedback_title" tools:ignore="MissingTranslation">Återkoppling och felrapporter</string>
+    <string name="feedback_report_bug" tools:ignore="MissingTranslation">Rapportera ett fel</string>
+    <string name="feedback_report_bug_hint" tools:ignore="MissingTranslation">Öppnar GitHub med informationen om din enhet ifylld.</string>
+    <string name="feedback_suggest" tools:ignore="MissingTranslation">Föreslå en funktion</string>
+    <string name="feedback_question" tools:ignore="MissingTranslation">Ställ en fråga</string>
+    <string name="credits_title" tools:ignore="MissingTranslation">Tack till</string>
+    <string name="credits_unavailable" tools:ignore="MissingTranslation">Det gick inte att läsa in uppgifterna.</string>
+    <string name="crash_channel_name" tools:ignore="MissingTranslation">Kraschrapporter</string>
+    <string name="crash_channel_description" tools:ignore="MissingTranslation">Erbjuder att rapportera en krasch. Inget skickas om du inte väljer det.</string>
+    <string name="crash_notification_title" tools:ignore="MissingTranslation">Pause stoppades oväntat</string>
+    <string name="crash_notification_text" tools:ignore="MissingTranslation">Tryck för att granska och rapportera det.</string>
+    <string name="crash_title" tools:ignore="MissingTranslation">Pause stoppades oväntat</string>
+    <string name="crash_intro" tools:ignore="MissingTranslation">Det här är exakt vad som skulle delas. Inget lämnar telefonen om du inte väljer att rapportera eller dela det.</string>
+    <string name="crash_note_label" tools:ignore="MissingTranslation">Vad gjorde du? (valfritt)</string>
+    <string name="crash_report_github" tools:ignore="MissingTranslation">Rapportera på GitHub</string>
+    <string name="crash_copy" tools:ignore="MissingTranslation">Kopiera rapport</string>
+    <string name="crash_share" tools:ignore="MissingTranslation">Dela …</string>
+    <string name="crash_discard" tools:ignore="MissingTranslation">Skicka inte</string>
+    <string name="crash_copied" tools:ignore="MissingTranslation">Rapporten kopierades.</string>
+    <string name="crash_copied_for_github" tools:ignore="MissingTranslation">Hela rapporten kopierades. Klistra in den i formuläret om mer information behövs.</string>
+    <string name="crash_unavailable" tools:ignore="MissingTranslation">Rapporten är inte längre tillgänglig.</string>
+    <string name="crash_close" tools:ignore="MissingTranslation">Stäng</string>
+    <string name="feedback_last_crash" tools:ignore="MissingTranslation">Rapportera den senaste kraschen</string>
+    <string name="feedback_last_crash_hint" tools:ignore="MissingTranslation">Pause stoppades oväntat. Granska rapporten och välj vad du vill göra.</string>
 </resources>
